@@ -1,0 +1,123 @@
+{
+  "$schema": "https://zed.dev/schema/themes/v0.1.0.json",
+  "name": "DefaultColorSchemesManager",
+  "author": "Converted from IntelliJ (DefaultColorSchemesManager)",
+  "themes": [
+    {
+      "name": "DefaultColorSchemesManager",
+      "appearance": "dark",
+      "style": {
+        "border": "#363636",
+        "panel.indent_guide_active": "#363636",
+        "error": "#ff6b6b",
+        "error.background": "#2d1b1b",
+        "error.border": "#ff6b6b",
+        "warning": "#ffd93d",
+        "warning.background": "#2d2a1b",
+        "warning.border": "#ffd93d",
+        "success": "#6bcf7f",
+        "success.background": "#1b2d1f",
+        "success.border": "#6bcf7f",
+        "info": "#74b9ff",
+        "info.background": "#1b2332",
+        "info.border": "#74b9ff",
+        "hint": "#a29bfe",
+        "hint.background": "#23212d",
+        "hint.border": "#a29bfe",
+        "conflict": "#fd79a8",
+        "conflict.background": "#2d1b26",
+        "conflict.border": "#fd79a8",
+        "created": "#00b894",
+        "created.background": "#1b2d28",
+        "created.border": "#00b894",
+        "deleted": "#e17055",
+        "deleted.background": "#2d201b",
+        "deleted.border": "#e17055",
+        "modified": "#fdcb6e",
+        "modified.background": "#2d271b",
+        "modified.border": "#fdcb6e",
+        "renamed": "#a29bfe",
+        "renamed.background": "#23212d",
+        "renamed.border": "#a29bfe",
+        "hidden": "#636e72",
+        "hidden.background": "#1e2021",
+        "hidden.border": "#636e72",
+        "unreachable": "#636e72",
+        "unreachable.background": "#1e2021",
+        "unreachable.border": "#636e72",
+        "predictive": "#74b9ff",
+        "predictive.background": "#1b2332",
+        "predictive.border": "#74b9ff",
+        "terminal.ansi.black": "#2d3748",
+        "terminal.ansi.red": "#e53e3e",
+        "terminal.ansi.green": "#38a169",
+        "terminal.ansi.yellow": "#d69e2e",
+        "terminal.ansi.blue": "#3182ce",
+        "terminal.ansi.magenta": "#805ad5",
+        "terminal.ansi.cyan": "#319795",
+        "terminal.ansi.white": "#a0aec0",
+        "terminal.ansi.bright_black": "#4a5568",
+        "terminal.ansi.bright_red": "#f56565",
+        "terminal.ansi.bright_green": "#48bb78",
+        "terminal.ansi.bright_yellow": "#ed8936",
+        "terminal.ansi.bright_blue": "#4299e1",
+        "terminal.ansi.bright_magenta": "#9f7aea",
+        "terminal.ansi.bright_cyan": "#4fd1c7",
+        "terminal.ansi.bright_white": "#f7fafc",
+        "terminal.ansi.dim_black": "#1a202c",
+        "terminal.ansi.dim_red": "#c53030",
+        "terminal.ansi.dim_green": "#2f855a",
+        "terminal.ansi.dim_yellow": "#b7791f",
+        "terminal.ansi.dim_blue": "#2c5282",
+        "terminal.ansi.dim_magenta": "#6b46c1",
+        "terminal.ansi.dim_cyan": "#285e61",
+        "terminal.ansi.dim_white": "#718096",
+        "terminal.bright_foreground": "#f7fafc",
+        "terminal.dim_foreground": "#718096",
+        "players": [
+          {
+            "cursor": "#566ddaff",
+            "background": "#566ddaff",
+            "selection": "#566dda3d"
+          },
+          {
+            "cursor": "#bf41bfff",
+            "background": "#bf41bfff",
+            "selection": "#bf41bf3d"
+          },
+          {
+            "cursor": "#aa563bff",
+            "background": "#aa563bff",
+            "selection": "#aa563b3d"
+          },
+          {
+            "cursor": "#955ae6ff",
+            "background": "#955ae6ff",
+            "selection": "#955ae63d"
+          },
+          {
+            "cursor": "#3a8bc6ff",
+            "background": "#3a8bc6ff",
+            "selection": "#3a8bc63d"
+          },
+          {
+            "cursor": "#be4677ff",
+            "background": "#be4677ff",
+            "selection": "#be46773d"
+          },
+          {
+            "cursor": "#a06d3aff",
+            "background": "#a06d3aff",
+            "selection": "#a06d3a3d"
+          },
+          {
+            "cursor": "#2b9292ff",
+            "background": "#2b9292ff",
+            "selection": "#2b92923d"
+          }
+        ],
+        "syntax": {}
+      }
+    }
+  ]
+}
